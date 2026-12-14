@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/gramstall-digital-goods-shop-software-with-telegram-bot-php-script/sitemap.xml
